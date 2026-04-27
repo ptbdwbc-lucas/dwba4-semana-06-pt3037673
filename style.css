@@ -1,0 +1,287 @@
+html{
+  scroll-behavior:smooth;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:#111;
+}
+
+/* CONTAINER */
+.container{
+  width:85%;
+  max-width:1100px;
+  margin:30px auto;
+  background:#ffffff;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* HEADER */
+header{
+  padding:25px 30px;
+  background:#fff;
+}
+
+header img{
+  width:320px;
+  max-width:100%;
+  display:block;
+}
+
+/* MENU */
+.menu{
+  background:#111;
+  padding:15px 30px;
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.menu a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  padding:8px 12px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.menu a:hover{
+  background:#2e7d32;
+  transform:translateY(-2px);
+}
+
+/* DROPDOWN */
+.dropdown{
+  position:relative;
+}
+
+.dropdown-content{
+  display:none;
+  position:absolute;
+  top:42px;
+  left:0;
+  background:#fff;
+  min-width:220px;
+  border-radius:8px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.18);
+  overflow:hidden;
+  z-index:100;
+}
+
+.dropdown-content a{
+  color:#111;
+  display:block;
+  padding:12px;
+  margin:0;
+}
+
+.dropdown-content a:hover{
+  background:#f1f1f1;
+  transform:none;
+}
+
+.dropdown:hover .dropdown-content{
+  display:block;
+}
+
+/* MAIN */
+main{
+  padding:30px;
+}
+
+/* CARDS */
+.card{
+  background:#fff;
+  border:1px solid #e8e8e8;
+  border-radius:12px;
+  padding:25px;
+  margin-bottom:25px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 24px rgba(0,0,0,0.12);
+}
+
+h1,h2,h3{
+  margin-bottom:15px;
+  color:#1b5e20;
+}
+
+p{
+  line-height:1.6;
+  margin-bottom:10px;
+}
+
+ul{
+  padding-left:20px;
+  line-height:1.9;
+}
+
+ul li a{
+  color:#2e7d32;
+  text-decoration:none;
+}
+
+ul li a:hover{
+  text-decoration:underline;
+}
+
+/* IMAGENS */
+.evento-img{
+  width:420px;
+  max-width:100%;
+  display:block;
+  border-radius:10px;
+  margin:15px 0;
+}
+
+.library-img{
+  width:140px;
+  display:block;
+  border-radius:10px;
+  margin:15px 0;
+}
+
+/* VIDEO */
+.suap-video{
+  width:100%;
+  max-width:700px;
+  height:380px;
+  border:none;
+  border-radius:12px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* FORMULÁRIOS */
+input,select,textarea,button{
+  width:100%;
+  padding:10px;
+  margin-bottom:14px;
+  border:1px solid #ccc;
+  border-radius:8px;
+  font-size:16px;
+}
+
+textarea{
+  min-height:120px;
+}
+
+button{
+  background:#2e7d32;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#1b5e20;
+}
+
+label{
+  font-weight:bold;
+  display:block;
+  margin-bottom:6px;
+}
+
+fieldset{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:18px;
+  margin-bottom:20px;
+}
+
+/* FOOTER */
+footer{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+  margin-top:20px;
+}
+
+/* TOPO */
+.top-link{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+}
+
+.top-link img{
+  width:58px;
+  height:58px;
+  transition:0.3s;
+}
+
+.top-link img:hover{
+  transform:scale(1.1);
+}
+
+.galeria{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
+
+.foto-card{
+  background:#fff;
+  border-radius:12px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 8px 20px rgba(0,0,0,0.10);
+  transition:0.3s;
+}
+
+.foto-card:hover{
+  transform:translateY(-6px) scale(1.02);
+  box-shadow:0 14px 28px rgba(0,0,0,0.16);
+}
+
+.foto-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:12px;
+}
+
+.foto-card h3{
+  margin-bottom:8px;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+
+  .container{
+    width:95%;
+  }
+
+  .menu{
+    justify-content:center;
+  }
+
+  main{
+    padding:20px;
+  }
+
+  .suap-video{
+    height:250px;
+  }
+}
